@@ -1,0 +1,13 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Caché de datos que descargan los notebooks
+yahoo_data/
+
+# Secretos (tokens de API)
+.env
+
+# Respaldo local (contiene el token original; no se sube)
+_respaldo/
